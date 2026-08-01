@@ -1,0 +1,199 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TenantConnect</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* Header */
+
+header{
+    background:#2c3e50;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+/* Content */
+
+.container{
+    width:90%;
+    margin:30px auto;
+}
+
+.content{
+    display:none;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.content.active{
+    display:block;
+}
+
+.property-card{
+    border:1px solid #ccc;
+    padding:15px;
+    margin-top:15px;
+    border-radius:8px;
+}
+
+/* Footer */
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:15px;
+    position:fixed;
+    bottom:0;
+    width:100%;
+}
+
+</style>
+
+<script>
+
+function showSection(sectionId){
+
+    var sections=document.getElementsByClassName("content");
+
+    for(var i=0;i<sections.length;i++){
+        sections[i].classList.remove("active");
+    }
+
+    document.getElementById(sectionId).classList.add("active");
+}
+
+window.onload=function(){
+    showSection("home");
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">TenantConnect</div>
+
+<nav>
+    <a onclick="showSection('home')">Home</a>
+    <a onclick="showSection('about')">About</a>
+    <a onclick="showSection('properties')">Properties</a>
+    <a onclick="showSection('contact')">Contact</a>
+</nav>
+
+</header>
+
+<div class="container">
+
+<div id="home" class="content">
+
+<h2>Welcome to TenantConnect</h2>
+
+<p>
+TenantConnect is an online rental management system that helps
+property owners and tenants manage properties, payments,
+maintenance requests, and rental agreements efficiently.
+</p>
+
+</div>
+
+<div id="about" class="content">
+
+<h2>About Us</h2>
+
+<p>
+TenantConnect provides a secure and user-friendly platform
+for managing rental properties. Owners can add properties,
+collect rent, and manage tenants, while tenants can view
+their rental details and payment history.
+</p>
+
+</div>
+
+<div id="properties" class="content">
+
+<h2>Available Properties</h2>
+
+<div class="property-card">
+<h3>2 BHK Apartment</h3>
+<p>Location: Hyderabad</p>
+<p>Rent: ₹15,000/month</p>
+</div>
+
+<div class="property-card">
+<h3>3 BHK Villa</h3>
+<p>Location: Vijayawada</p>
+<p>Rent: ₹25,000/month</p>
+</div>
+
+<div class="property-card">
+<h3>1 BHK Flat</h3>
+<p>Location: Visakhapatnam</p>
+<p>Rent: ₹10,000/month</p>
+</div>
+
+</div>
+
+<div id="contact" class="content">
+
+<h2>Contact Us</h2>
+
+<p><strong>Email:</strong> support@tenantconnect.com</p>
+
+<p><strong>Phone:</strong> +91 98765 43210</p>
+
+<p><strong>Address:</strong> TenantConnect, Hyderabad, Telangana, India</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>&copy; 2026 TenantConnect. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
+```

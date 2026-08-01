@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tenant Management System</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#f4f6f9;
+    }
+
+    /* Header */
+    header{
+        background:#2c3e50;
+        color:white;
+        padding:15px 50px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+
+    .logo{
+        font-size:28px;
+        font-weight:bold;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin-left:20px;
+        font-size:16px;
+    }
+
+    nav a:hover{
+        color:#f39c12;
+    }
+
+    /* Hero Section */
+    .hero{
+        text-align:center;
+        padding:80px 20px;
+        background:linear-gradient(to right,#3498db,#2ecc71);
+        color:white;
+    }
+
+    .hero h1{
+        font-size:42px;
+        margin-bottom:20px;
+    }
+
+    .hero p{
+        font-size:18px;
+        max-width:800px;
+        margin:auto;
+        line-height:1.6;
+    }
+
+    .buttons{
+        margin-top:30px;
+    }
+
+    .btn{
+        padding:12px 25px;
+        margin:10px;
+        border:none;
+        border-radius:5px;
+        cursor:pointer;
+        font-size:16px;
+        text-decoration:none;
+        display:inline-block;
+    }
+
+    .signin{
+        background:#f39c12;
+        color:white;
+    }
+
+    .login{
+        background:white;
+        color:#2c3e50;
+    }
+
+    /* Features Section */
+    .container{
+        width:90%;
+        margin:auto;
+        padding:50px 0;
+    }
+
+    .features{
+        display:flex;
+        gap:30px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .card{
+        background:white;
+        width:400px;
+        padding:25px;
+        border-radius:10px;
+        box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .card h2{
+        color:#2c3e50;
+        margin-bottom:15px;
+    }
+
+    .card ul{
+        margin-left:20px;
+    }
+
+    .card li{
+        margin-bottom:10px;
+    }
+
+    /* Footer */
+    footer{
+        background:#2c3e50;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:30px;
+    }
+</style>
+
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">TenantConnect</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Properties</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Welcome to TenantConnect</h1>
+
+    <p>
+        TenantConnect is a smart platform that bridges the gap between
+        property owners and tenants. Easily manage rental properties,
+        rental agreements, payments, maintenance requests, and communication
+        through one secure application.
+    </p>
+
+    <div class="buttons">
+        <a href="signup.html" class="btn signin">Sign Up</a>
+        <a href="login.html" class="btn login">Login</a>
+    </div>
+</section>
+
+<!-- Features -->
+<div class="container">
+    <div class="features">
+
+        <!-- Tenant Section -->
+        <div class="card">
+            <h2>For Tenants</h2>
+
+            <ul>
+                <li>Search and view rental properties.</li>
+                <li>Submit rental applications online.</li>
+                <li>Pay rent securely.</li>
+                <li>Track payment history.</li>
+                <li>Raise maintenance requests.</li>
+                <li>Communicate directly with owners.</li>
+            </ul>
+        </div>
+
+        <!-- Owner Section -->
+        <div class="card">
+            <h2>For Property Owners</h2>
+
+            <ul>
+                <li>List and manage rental properties.</li>
+                <li>Track tenant details.</li>
+                <li>Monitor rent payments.</li>
+                <li>Approve or reject applications.</li>
+                <li>Manage maintenance requests.</li>
+                <li>Generate rental reports.</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 TenantConnect. All Rights Reserved.</p>
+    <p>Email: support@tenantconnect.com | Phone: +91 98765 43210</p>
+</footer>
+
+</body>
+</html>
